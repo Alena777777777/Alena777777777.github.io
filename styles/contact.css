@@ -1,0 +1,144 @@
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+body {
+background-color: #f7f5f0;
+color: #141517;
+font-family: 'Google Sans Code';
+overflow-x: hidden;
+}
+
+p {
+line-height: 1.2;
+margin-bottom: 6px;
+}
+
+img {
+max-width: 100%;
+}
+
+a:link {
+color: #141517;
+text-decoration: none;
+}
+
+a:visited {
+color: #141517;
+}
+
+a:hover {
+color: #ff1f8e;
+text-decoration: underline;
+}
+
+a:active {
+color: #ff1f8e;
+}
+
+.container {
+background-color: #f7f5f0;
+max-width: 1200px;
+margin-left: auto;
+margin-right: auto;
+display: flex;
+flex-wrap: wrap;
+margin-top: 25px;
+}
+
+main{
+
+    width: 100%;
+    text-align: center;
+    padding-top: 30px;
+}
+
+main h1 {
+color: #f7f5f0;
+text-decoration: none;
+background-color: #000000;
+width: 400px;
+max-width: 80%;
+padding: 10px 10px;
+margin-bottom: 25px;
+margin-top: 30px;
+margin-left:auto;
+margin-right: auto;
+border-radius: 0;
+display: block;
+font-weight: normal;
+font-size: 1em;
+}
+
+.img { display: block; 
+    width: 400px; 
+    max-width: 85%; 
+    margin-left: auto;
+    margin-right: auto;
+    justify-content: center;
+}
+main p{
+    width: 100%;
+    text-align: center;
+    margin-top: 30px;
+    color: #ff1f8e;
+}
+
+footer{
+    width: 190px;
+    display: flex;
+    margin-left: auto;
+    margin-right: 40px;
+    justify-content:center;
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+
+footer a:link,
+footer a:visited {
+color: #f7f5f0;
+text-decoration: none;
+background-color: #ff1f8e;
+padding: 10px 15px 10px 15px;
+margin-right: 40px;
+border-radius: 0;
+display: block;
+}
+
+footer a:hover,
+footer a:active {
+background-color: #141517;
+}
+
+
+
+/* css for mobile screens 600px or smaller */
+@media screen and (max-width: 600px) {
+body {
+background-color: #f7f5f0;
+}
+
+.container {
+flex-direction: column;
+}
+nav ul {
+flex-direction: column;
+align-items: stretch;
+width: 100%;
+}
+nav a:link,
+nav a:visited {
+padding: 20px 30px 20px 30px;
+margin-bottom: 10px;
+text-align: center;
+}
+main,
+aside {
+padding: 20px;
+}
+footer {
+text-align: center;
+}
+}
